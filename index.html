@@ -6,7 +6,6 @@
 
   <title>Proyecto Annobón | Educación, Cultura y Esperanza</title>
 
-  <!-- Fuentes, iconos y animaciones -->
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&family=Montserrat:wght@300;400;600;700;800&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 
@@ -22,15 +21,8 @@
       --shadow:0 30px 80px rgba(0,0,0,.25);
     }
 
-    * {
-      margin:0;
-      padding:0;
-      box-sizing:border-box;
-    }
-
-    html {
-      scroll-behavior:smooth;
-    }
+    * { margin:0; padding:0; box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
 
     body {
       font-family:'Montserrat',sans-serif;
@@ -52,14 +44,8 @@
       z-index:-3;
     }
 
-    #particles {
-      position:fixed;
-      inset:0;
-      z-index:-2;
-      pointer-events:none;
-    }
+    #particles { position:fixed; inset:0; z-index:-2; pointer-events:none; }
 
-    /* Google Translate: se oculta la barra superior para que no tape el menú */
     .goog-te-banner-frame,
     .goog-te-banner-frame.skiptranslate,
     iframe.goog-te-banner-frame,
@@ -72,10 +58,7 @@
       height:0!important;
     }
 
-    .goog-text-highlight {
-      background-color:transparent!important;
-      box-shadow:none!important;
-    }
+    .goog-text-highlight { background-color:transparent!important; box-shadow:none!important; }
 
     .goog-te-gadget,
     .goog-te-gadget span,
@@ -84,7 +67,6 @@
       display:none!important;
     }
 
-    /* Navigation */
     nav {
       position:fixed;
       top:0;
@@ -115,21 +97,10 @@
       white-space:nowrap;
     }
 
-    nav.sticky .logo {
-      color:var(--emerald);
-    }
+    nav.sticky .logo { color:var(--emerald); }
 
-    .nav-right {
-      display:flex;
-      align-items:center;
-      gap:18px;
-    }
-
-    .nav-links {
-      display:flex;
-      gap:18px;
-      align-items:center;
-    }
+    .nav-right { display:flex; align-items:center; gap:18px; }
+    .nav-links { display:flex; gap:18px; align-items:center; }
 
     .nav-links a {
       color:white;
@@ -139,17 +110,9 @@
       transition:.25s;
     }
 
-    .nav-links a:hover {
-      color:var(--gold);
-    }
-
-    nav.sticky .nav-links a {
-      color:var(--deep);
-    }
-
-    nav.sticky .nav-links a:hover {
-      color:var(--emerald);
-    }
+    .nav-links a:hover { color:var(--gold); }
+    nav.sticky .nav-links a { color:var(--deep); }
+    nav.sticky .nav-links a:hover { color:var(--emerald); }
 
     .translator {
       position:relative;
@@ -195,7 +158,6 @@
       overflow:hidden;
     }
 
-    /* Hero */
     .hero {
       min-height:100vh;
       position:relative;
@@ -220,12 +182,7 @@
       background:linear-gradient(to top,var(--sand),transparent 23%);
     }
 
-    .hero-content {
-      position:relative;
-      z-index:2;
-      max-width:1120px;
-      padding:20px;
-    }
+    .hero-content { position:relative; z-index:2; max-width:1120px; padding:20px; }
 
     .hero-tag {
       color:var(--gold);
@@ -278,25 +235,15 @@
       backdrop-filter:blur(12px);
     }
 
-    .btn-primary {
-      background:var(--gold);
-      color:var(--deep);
-    }
-
-    .btn-glass {
-      background:rgba(255,255,255,.13);
-      color:white;
-    }
+    .btn-primary { background:var(--gold); color:var(--deep); }
+    .btn-glass { background:rgba(255,255,255,.13); color:white; }
 
     .btn:hover {
       transform:translateY(-6px) scale(1.04);
       box-shadow:0 20px 40px rgba(0,0,0,.25);
     }
 
-    /* Sections */
-    section {
-      padding:100px 6%;
-    }
+    section { padding:100px 6%; }
 
     .section-title {
       font-family:'Cinzel',serif;
@@ -315,12 +262,7 @@
       color:#385164;
     }
 
-    .split {
-      display:grid;
-      grid-template-columns:1fr 1fr;
-      gap:55px;
-      align-items:center;
-    }
+    .split { display:grid; grid-template-columns:1fr 1fr; gap:55px; align-items:center; }
 
     .glass-panel {
       background:rgba(255,255,255,.75);
@@ -346,9 +288,7 @@
       transition:1s;
     }
 
-    .image-frame:hover img {
-      transform:scale(1.08);
-    }
+    .image-frame:hover img { transform:scale(1.08); }
 
     .badge {
       display:inline-block;
@@ -360,7 +300,6 @@
       margin-bottom:18px;
     }
 
-    /* Map */
     .map-section {
       background:linear-gradient(135deg,var(--deep),var(--emerald));
       color:white;
@@ -368,13 +307,8 @@
       overflow:hidden;
     }
 
-    .map-section .section-title {
-      color:var(--gold);
-    }
-
-    .map-section .section-subtitle {
-      color:#dbe8df;
-    }
+    .map-section .section-title { color:var(--gold); }
+    .map-section .section-subtitle { color:#dbe8df; }
 
     .map-grid {
       display:grid;
@@ -399,7 +333,6 @@
       box-shadow:var(--shadow);
     }
 
-    /* Cards */
     .cards {
       display:grid;
       grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
@@ -430,9 +363,7 @@
       box-shadow:0 35px 80px rgba(0,0,0,.18);
     }
 
-    .card:hover::before {
-      opacity:1;
-    }
+    .card:hover::before { opacity:1; }
 
     .card i {
       font-size:2.7rem;
@@ -451,13 +382,8 @@
       color:white;
     }
 
-    .dark .section-title {
-      color:var(--gold);
-    }
-
-    .dark .section-subtitle {
-      color:#cddbe0;
-    }
+    .dark .section-title { color:var(--gold); }
+    .dark .section-subtitle { color:#cddbe0; }
 
     .dark .card {
       background:rgba(255,255,255,.08);
@@ -466,11 +392,8 @@
       backdrop-filter:blur(16px);
     }
 
-    .dark .card h3 {
-      color:white;
-    }
+    .dark .card h3 { color:white; }
 
-    /* Stats */
     .stats {
       display:grid;
       grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
@@ -492,25 +415,69 @@
       color:var(--gold);
     }
 
-    /* Timeline */
     .timeline {
-      max-width:1000px;
+      max-width:1180px;
       margin:auto;
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:28px;
     }
 
     .timeline-item {
       background:white;
-      margin:25px 0;
-      padding:30px;
-      border-radius:24px;
-      box-shadow:0 12px 35px rgba(0,0,0,.08);
-      border-left:8px solid var(--gold);
+      padding:0 0 28px;
+      border-radius:28px;
+      overflow:hidden;
+      box-shadow:0 18px 48px rgba(0,0,0,.12);
+      border:1px solid rgba(255,255,255,.18);
+      transition:.35s;
+      color:var(--deep);
     }
 
-    /* Profile */
-    .profile {
-      background:var(--cream);
+    .timeline-item:hover {
+      transform:translateY(-12px);
+      box-shadow:0 30px 70px rgba(0,0,0,.22);
     }
+
+    .timeline-item img {
+      width:100%;
+      height:240px;
+      object-fit:cover;
+      display:block;
+      filter:saturate(1.08) contrast(1.03);
+    }
+
+    .timeline-content {
+      padding:24px;
+    }
+
+    .timeline-content h3 {
+      color:var(--emerald);
+      font-size:1.18rem;
+      margin-bottom:14px;
+    }
+
+    .timeline-content p {
+      line-height:1.75;
+      color:#385164;
+      font-size:.95rem;
+    }
+
+    .phase-number {
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      width:42px;
+      height:42px;
+      border-radius:50%;
+      background:var(--gold);
+      color:var(--deep);
+      font-weight:900;
+      margin-bottom:14px;
+      box-shadow:0 10px 25px rgba(212,175,55,.28);
+    }
+
+    .profile { background:var(--cream); }
 
     .profile-card {
       max-width:1080px;
@@ -564,14 +531,8 @@
       margin-top:18px;
     }
 
-    .cta {
-      margin-top:30px;
-      display:flex;
-      gap:18px;
-      flex-wrap:wrap;
-    }
+    .cta { margin-top:30px; display:flex; gap:18px; flex-wrap:wrap; }
 
-    /* Floating buttons */
     .floating {
       position:fixed;
       right:22px;
@@ -596,19 +557,10 @@
       transition:.3s;
     }
 
-    .float-btn:hover {
-      transform:scale(1.12) rotate(8deg);
-    }
+    .float-btn:hover { transform:scale(1.12) rotate(8deg); }
+    .float-whatsapp { background:#25D366; }
+    .float-mail { background:var(--gold); }
 
-    .float-whatsapp {
-      background:#25D366;
-    }
-
-    .float-mail {
-      background:var(--gold);
-    }
-
-    /* Audio widget */
     .audio-widget {
       position:fixed;
       left:22px;
@@ -633,9 +585,7 @@
       transition:.3s;
     }
 
-    .audio-toggle:hover {
-      transform:scale(1.08) rotate(-5deg);
-    }
+    .audio-toggle:hover { transform:scale(1.08) rotate(-5deg); }
 
     .audio-panel {
       position:absolute;
@@ -677,12 +627,7 @@
       line-height:1.4;
     }
 
-    .audio-controls {
-      display:flex;
-      gap:10px;
-      align-items:center;
-      margin-bottom:12px;
-    }
+    .audio-controls { display:flex; gap:10px; align-items:center; margin-bottom:12px; }
 
     .audio-main-btn {
       border:none;
@@ -707,18 +652,8 @@
       cursor:pointer;
     }
 
-    .volume-row {
-      display:flex;
-      gap:10px;
-      align-items:center;
-      font-size:.85rem;
-    }
-
-    .volume-row input {
-      width:100%;
-      accent-color:var(--gold);
-      cursor:pointer;
-    }
+    .volume-row { display:flex; gap:10px; align-items:center; font-size:.85rem; }
+    .volume-row input { width:100%; accent-color:var(--gold); cursor:pointer; }
 
     footer {
       background:#02060a;
@@ -727,7 +662,6 @@
       padding:60px 20px;
     }
 
-    /* Animations */
     .reveal {
       opacity:0;
       transform:translateY(50px);
@@ -739,71 +673,22 @@
       transform:translateY(0);
     }
 
-    @keyframes fadeDown {
-      from {opacity:0;transform:translateY(-35px)}
-      to {opacity:1;transform:translateY(0)}
-    }
-
-    @keyframes riseTitle {
-      from {opacity:0;transform:translateY(100px)}
-      to {opacity:1;transform:translateY(0)}
-    }
-
-    @keyframes fadeUp {
-      from {opacity:0;transform:translateY(40px)}
-      to {opacity:1;transform:translateY(0)}
-    }
+    @keyframes fadeDown { from {opacity:0;transform:translateY(-35px)} to {opacity:1;transform:translateY(0)} }
+    @keyframes riseTitle { from {opacity:0;transform:translateY(100px)} to {opacity:1;transform:translateY(0)} }
+    @keyframes fadeUp { from {opacity:0;transform:translateY(40px)} to {opacity:1;transform:translateY(0)} }
 
     @media(max-width:900px) {
-      nav {
-        padding:0 18px;
-      }
-
-      .nav-links {
-        display:none;
-      }
-
-      .split,
-      .map-grid,
-      .profile-card {
-        grid-template-columns:1fr;
-      }
-
-      section {
-        padding:75px 6%;
-      }
-
-      .hero-tag {
-        letter-spacing:3px;
-      }
-
-      .profile-photo {
-        min-height:360px;
-      }
-
-      .translator {
-        gap:5px;
-        padding:6px 8px;
-      }
-
-      .translator button {
-        padding:6px 8px;
-        font-size:.75rem;
-      }
-
-      .audio-panel {
-        width:260px;
-      }
-
-      .floating {
-        right:14px;
-        bottom:14px;
-      }
-
-      .audio-widget {
-        left:14px;
-        bottom:14px;
-      }
+      nav { padding:0 18px; }
+      .nav-links { display:none; }
+      .split, .map-grid, .profile-card { grid-template-columns:1fr; }
+      section { padding:75px 6%; }
+      .hero-tag { letter-spacing:3px; }
+      .profile-photo { min-height:360px; }
+      .translator { gap:5px; padding:6px 8px; }
+      .translator button { padding:6px 8px; font-size:.75rem; }
+      .audio-panel { width:260px; }
+      .floating { right:14px; bottom:14px; }
+      .audio-widget { left:14px; bottom:14px; }
     }
   </style>
 </head>
@@ -992,26 +877,61 @@
 <section class="dark">
   <h2 class="section-title reveal">Una visión por etapas</h2>
 
+  <p class="section-subtitle reveal">
+    Cada fase representa una evolución concreta del proyecto: desde la llegada de los primeros libros hasta la creación
+    de espacios educativos iluminados, organizados y conectados.
+  </p>
+
   <div class="timeline">
+
     <div class="timeline-item reveal">
-      <h3>Fase 1 — Recogida y organización</h3>
-      <p>Reunir libros, material escolar, lámparas solares y recursos básicos para iniciar el espacio educativo.</p>
+      <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&q=90" alt="Recogida de libros">
+      <div class="timeline-content">
+        <div class="phase-number">1</div>
+        <h3>📚 Fase 1 — Recogida y organización</h3>
+        <p>
+          Reunir libros, material escolar, cuadernos, mochilas, lápices y recursos básicos.
+          Esta primera etapa permite crear una base concreta para comenzar la biblioteca comunitaria.
+        </p>
+      </div>
     </div>
 
     <div class="timeline-item reveal">
-      <h3>Fase 2 — Biblioteca comunitaria</h3>
-      <p>Organizar un espacio de lectura accesible, seguro y útil para niños, jóvenes y familias.</p>
+      <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&q=90" alt="Biblioteca comunitaria">
+      <div class="timeline-content">
+        <div class="phase-number">2</div>
+        <h3>🏛️ Fase 2 — Biblioteca comunitaria</h3>
+        <p>
+          Organizar un espacio de lectura accesible, seguro y acogedor para niños, jóvenes y familias.
+          La biblioteca debe ser un lugar vivo para leer, estudiar, compartir y aprender.
+        </p>
+      </div>
     </div>
 
     <div class="timeline-item reveal">
-      <h3>Fase 3 — Educación y actividades</h3>
-      <p>Crear talleres de lectura, escritura, cultura local, apoyo escolar y actividades creativas.</p>
+      <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&q=90" alt="Educación y talleres">
+      <div class="timeline-content">
+        <div class="phase-number">3</div>
+        <h3>✨ Fase 3 — Educación y actividades</h3>
+        <p>
+          Crear talleres de lectura, apoyo escolar, escritura, cultura local y actividades creativas.
+          El objetivo es fortalecer la confianza, la curiosidad y el pensamiento crítico de los niños.
+        </p>
+      </div>
     </div>
 
     <div class="timeline-item reveal">
-      <h3>Fase 4 — Conexión digital</h3>
-      <p>Introducir recursos tecnológicos sencillos para abrir el acceso a contenidos educativos offline.</p>
+      <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&q=90" alt="Tecnología educativa">
+      <div class="timeline-content">
+        <div class="phase-number">4</div>
+        <h3>💻 Fase 4 — Conexión digital</h3>
+        <p>
+          Introducir poco a poco tablets, ordenadores, proyectores, memorias USB educativas y soluciones solares.
+          La tecnología puede abrir acceso a contenidos offline y nuevas oportunidades.
+        </p>
+      </div>
     </div>
+
   </div>
 </section>
 
@@ -1058,7 +978,6 @@
   <p style="margin-top:25px;font-size:.85rem;color:#aaa">© 2026 Proyecto Annobón</p>
 </footer>
 
-<!-- Botones flotantes de contacto -->
 <div class="floating">
   <a class="float-btn float-whatsapp" href="https://wa.me/240222625175" title="WhatsApp">
     <i class="fab fa-whatsapp"></i>
@@ -1069,7 +988,6 @@
   </a>
 </div>
 
-<!-- Música flotante -->
 <div class="audio-widget" id="audioWidget">
   <div class="audio-panel">
     <div class="audio-title"><i class="fa-solid fa-music"></i> Música del proyecto</div>
@@ -1102,12 +1020,10 @@
 </div>
 
 <script>
-  /* Navigation sticky */
   window.addEventListener("scroll", () => {
     document.querySelector("nav").classList.toggle("sticky", window.scrollY > 20);
   });
 
-  /* Animación al hacer scroll */
   const revealElements = document.querySelectorAll(".reveal");
 
   const revealObserver = new IntersectionObserver(entries => {
@@ -1120,7 +1036,6 @@
 
   revealElements.forEach(el => revealObserver.observe(el));
 
-  /* Contadores */
   const counters = document.querySelectorAll(".counter");
 
   const runCounter = (counter) => {
@@ -1151,7 +1066,6 @@
 
   counters.forEach(counter => counterObserver.observe(counter));
 
-  /* Partículas doradas */
   const canvas = document.getElementById("particles");
   const ctx = canvas.getContext("2d");
   let particles = [];
@@ -1196,7 +1110,6 @@
 
   animateParticles();
 
-  /* Audio */
   const audioWidget = document.getElementById("audioWidget");
   const audioToggleBtn = document.getElementById("audioToggleBtn");
   const audio = document.getElementById("projectAudio");
@@ -1243,7 +1156,6 @@
     }
   });
 
-  /* Google Translate */
   function googleTranslateElementInit() {
     new google.translate.TranslateElement({
       pageLanguage: 'es',
